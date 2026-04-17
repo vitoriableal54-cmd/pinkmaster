@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pink Master – Maquiagens & Cosméticos</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- CURSOR PERSONALIZADO -->
+  <div class="cursor"></div>
+  <div class="cursor-follower"></div>
+
+  <!-- LOADER -->
+  <div class="loader" id="loader">
+    <div class="loader-logo">
+      <span>Pink</span><span>Master</span>
+    </div>
+    <div class="loader-bar"><div class="loader-fill"></div></div>
+  </div>
+
+  <!-- HEADER / NAV -->
+  <header id="header">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-icon"><i class="fa-solid fa-heart"></i></span>
+        <div class="logo-text">
+          <span class="logo-pink">Pink</span><span class="logo-master">Master</span>
+        </div>
+      </div>
+      <nav class="nav-links" id="navLinks">
+        <a href="#sobre" class="nav-link" data-tab="sobre">Sobre Nós</a>
+        <a href="#produtos" class="nav-link" data-tab="produtos">Produtos</a>
+        <a href="#contato" class="nav-link" data-tab="contato">Contato</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="btn-whatsapp-nav" onclick="openWhatsApp()">
+          <i class="fab fa-whatsapp"></i> Fale Conosco
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-blob blob1"></div>
+      <div class="hero-blob blob2"></div>
+      <div class="hero-blob blob3"></div>
+      <div class="particles" id="particles"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">✦ Nova Coleção 2025</div>
+      <h1 class="hero-title">
+        Realce a sua<br/>
+        <em>beleza natural</em><br/>
+        com estilo
+      </h1>
+      <p class="hero-sub">Maquiagens, cosméticos e produtos de skincare selecionados para valorizar quem você é.</p>
+      <div class="hero-cta">
+        <button class="btn-primary" onclick="scrollToSection('produtos')">
+          Ver Produtos <i class="fa-solid fa-arrow-right"></i>
+        </button>
+        <button class="btn-outline" onclick="scrollToSection('sobre')">
+          Nossa História
+        </button>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-circle-outer">
+        <div class="hero-circle-inner">
+          <div class="hero-emoji-grid">
+            <span class="float-item fi1">💄</span>
+            <span class="float-item fi2">✨</span>
+            <span class="float-item fi3">🌸</span>
+            <span class="float-item fi4">💅</span>
+            <span class="float-item fi5">🧴</span>
+            <span class="float-item fi6">💆‍♀️</span>
+          </div>
+          <div class="hero-center-icon">🌺</div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>Role para baixo</span>
+      <div class="scroll-line"><div class="scroll-dot"></div></div>
+    </div>
+  </section>
+
+  <!-- SOBRE NÓS -->
+  <section class="section" id="sobre">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">✦ Quem Somos</span>
+        <h2 class="section-title">Sobre a <em>Pink Master</em></h2>
+      </div>
+      <div class="sobre-grid">
+        <div class="sobre-visual">
+          <div class="sobre-card-big">
+            <div class="sobre-icon-big">🌸</div>
+            <div class="sobre-glow"></div>
+          </div>
+          <div class="sobre-stat stat1">
+            <strong>+5 Anos</strong>
+            <span>de experiência</span>
+          </div>
+          <div class="sobre-stat stat2">
+            <strong>+200</strong>
+            <span>produtos</span>
+          </div>
+          <div class="sobre-stat stat3">
+            <strong>98%</strong>
+            <span>satisfação</span>
+          </div>
+        </div>
+        <div class="sobre-text">
+          <p class="sobre-lead">A Pink Master nasceu da paixão pela beleza e pelo desejo de oferecer produtos de alta qualidade que celebram a individualidade de cada mulher.</p>
+          <p>Nossa loja foi fundada com um único propósito: tornar a beleza acessível, inclusiva e divertida. Acreditamos que maquiagem é uma forma de expressão, não uma obrigação.</p>
+          <p>Trabalhamos com marcas cuidadosamente selecionadas, priorizando fórmulas de longa duração, pigmentação rica e ingredientes que respeitam sua pele.</p>
+          <div class="sobre-values">
+            <div class="value-item">
+              <i class="fa-solid fa-leaf"></i>
+              <span>Cruelty-free</span>
+            </div>
+            <div class="value-item">
+              <i class="fa-solid fa-star"></i>
+              <span>Alta qualidade</span>
+            </div>
+            <div class="value-item">
+              <i class="fa-solid fa-heart"></i>
+              <span>Para todos</span>
+            </div>
+            <div class="value-item">
+              <i class="fa-solid fa-truck"></i>
+              <span>Entrega rápida</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUTOS -->
+  <section class="section section-alt" id="produtos">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">✦ Nosso Catálogo</span>
+        <h2 class="section-title">Nossos <em>Produtos</em></h2>
+        <p class="section-desc">Encontre tudo que você precisa para se sentir poderosa todos os dias.</p>
+      </div>
+
+      <!-- FILTROS -->
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="todos">Todos</button>
+        <button class="filter-btn" data-filter="labios">Lábios</button>
+        <button class="filter-btn" data-filter="base">Base & Corretivo</button>
+        <button class="filter-btn" data-filter="rosto">Rosto</button>
+        <button class="filter-btn" data-filter="cabelo">Cabelo</button>
+        <button class="filter-btn" data-filter="skincare">Skincare</button>
+      </div>
+
+      <!-- GRID DE PRODUTOS -->
+      <div class="products-grid" id="productsGrid">
+
+        <!-- BATONS -->
+        <div class="product-card" data-cat="labios">
+          <div class="product-badge">Favorito</div>
+          <div class="product-img" style="background: linear-gradient(135deg,#ff6b9d,#c40049)">
+            <img src="https://images.tcdn.com.br/img/img_prod/1116345/batom_ginger_glow_liquido_matte_longa_duracao_mari_maria_255_2_4cde681ed00b1ff4a150ab1153823633.jpg" alt="imagens de batões">
+            <div class="product-color-dots">
+              <span style="background:#c40049"></span>
+              <span style="background:#ff6b9d"></span>
+              <span style="background:#8b0000"></span>
+              <span style="background:#ff1744"></span>
+            </div>
+          </div>
+          <div class="product-info">
+            <span class="product-cat">Lábios</span>
+            <h3>Batom Matte Intenso</h3>
+            <p>Fórmula de longa duração com pigmentação rica. Disponível em 12 cores vibrantes.</p>
+            <div class="product-footer">
+              <span class="product-price">R$ 34,90</span>
+              <button class="btn-card" onclick="openWhatsApp('Batom Matte Intenso')"><i class="fab fa-whatsapp"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-cat="labios">
+          <div class="product-img" style="background: linear-gradient(135deg,#ffb3c6,#ff4d6d)">
+            <img src="https://static.riachuelo.com.br/RCHLO/13868020001/portrait/379f632e944f221298a712af941667e1ca61ea5d.jpg?imwidth=600" alt="">
+            <div class="product-color-dots">
+              <span style="background:#ff4d6d"></span>
+              <span style="background:#ff85a1"></span>
+              <span style="background:#ffc8dd"></span>
+            </div>
+          </div>
+          <div class="product-info">
+            <span class="product-cat">Lábios</span>
+            <h3>Batom Gloss Nude</h3>
+            <p>Brilho hidratante com efeito plump. Tons nude e rosados para o dia a dia.</p>
+            <div class="product-footer">
+              <span class="product-price">R$ 28,90</span>
+              <button class="btn-card" onclick="openWhatsApp('Batom Gloss Nude')"><i class="fab fa-whatsapp"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-cat="labios">
+          <div class="product-img" style="background: linear-gradient(135deg,#3d0000,#800020)">
+    
+            <img src="https://i0.wp.com/belezinha.nyc3.digitaloceanspaces.com/wp-content/uploads/2021/07/19173345/dior.jpg?ssl=1" alt="">
+            <div class="product-color-dots">
+              <span style="background:#800020"></span>
+              <span style="background:#3d0000"></span>
+              <span style="background:#990000"></span>
+            </div>
+          </div>
+          <div class="product-info">
+            <span class="product-cat">Lábios</span>
+            <h3>Batom Velvet Dark</h3>
+            <p>Tons escuros aveludados para um look sofisticado e impactante. Alta cobertura.</p>
+            <div class="product-footer">
+              <span class="product-price">R$ 39,90</span>
+              <button class="btn-card" onclick="openWhatsApp('Batom Velvet Dark')"><i class="fab fa-whatsapp"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- BASE & CORRETIVO -->
+        <div class="product-card" data-cat="base">
+          <div class="product-badge new-badge">Novo</div>
+          <div class="product-img" style="background: linear-gradient(135deg,#ffd6ba,#e8a87c)">
+    
+            <img src="https://cdn.vnda.com.br/950x/delmondostore/2022/01/27/11_1_4_428_DIOR_BASEFOREVERSKINGLOW_4N_01.jpg?v=1643292728" alt="">
+          </div>
+          <div class="product-info">
+            <span class="product-cat">Base</span>
+            <h3>Base Skin Fusion</h3>
+            <p>Cobertura total com efeito pele natural. 30 tons inclusivos. FPS 30.</p>
+            <div class="product-footer">
+              <span class="product-price">R$ 79,90</span>
+              <button class="btn-card" onclick="openWhatsApp('Base Skin Fusion')"><i class="fab fa-whatsapp"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-cat="base">
+          <div class="product-img" style="background: linear-gradient(135deg,#ffe0c4,#f5c09a)">
+            <span class="product-emoji">✨</span>
+          </div>
+          <div class="product-info">
+            <span class="product-cat">Corretivo</span>
+            <h3>Corretivo HD Pro</h3>
+            <p>Cobertura máxima de olheiras e imperfeições. Fórmula leve e confortável.</p>
+            <div class="product-footer">
+              <span class="product-price">R$ 45,90</span>
+              <button class="btn-card" onclick="openWhatsApp('Corretivo HD Pro')"><i class="fab fa-whatsapp"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- ROSTO -->
+        <div class="product-card" data-cat="rosto">
+          <div class="product-img" style="background: linear-gradient(135deg,#ffb3ba,#ff6b81)">
+            <span class="product-emoji">🌸</span>
+          </div>
+          <div class="product-info">
+            <span class="product-cat">Blush</span>
+            <h3>Blush Rose Glow</h3>
+            <p>Blush em pó com acabamento luminoso. Tons rosados e pêssego para um rubor natural.</p>
+            <div class="product-footer">
+              <span class="product-price">R$ 52,90</span>
+              <button class="btn-card" onclick="openWhatsApp('Blush Rose Glow')"><i class="fab fa-whatsapp"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-cat="rosto">
+          <div class="product-badge">Popular</div>
+          <div class="product-img" style="background: linear-gradient(135deg,#ffe8a1,#ffd060)">
+            <span class="product-emoji">🌟</span>
+          </div>
+          <div class="product-info">
+            <span class="product-cat">Iluminador</span>
+            <h3>Iluminador Dourado</h3>
+            <p>Pó iluminador de alta reflexão para bochechas, nariz e clavícula. Brilho intenso.</p>
+            <div class="product-footer">
+              <span class="product-price">R$ 48,90</span>
+              <button class="btn-card" onclick="openWhatsApp('Iluminador Dourado')"><i class="fab fa-whatsapp"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- CABELO -->
+        <div class="product-card" data-cat="cabelo">
+          <div class="product-img" style="background: linear-gradient(135deg,#d4a5f5,#9b59b6)">
+            <span class="product-emoji">💆‍♀️</span>
+          </div>
+          <div class="product-info">
+            <span class="product-cat">Cabelo</span>
+            <h3>Escova Profissional</h3>
+            <p>Escova de cerdas mistas para finalização e escovação profissional. Antiestática.</p>
+            <div class="product-footer">
+              <span class="product-price">R$ 65,90</span>
+              <button class="btn-card" onclick="openWhatsApp('Escova Profissional')"><i class="fab fa-whatsapp"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-cat="cabelo">
+          <div class="product-img" style="background: linear-gradient(135deg,#b5ead7,#6abf95)">
+            <span class="product-emoji">🌿</span>
+          </div>
+          <div class="product-info">
+            <span class="product-cat">Cabelo</span>
+            <h3>Máscara Nutritiva</h3>
+            <p>Tratamento intensivo de hidratação para fios secos e danificados. Com óleo de argan.</p>
+            <div class="product-footer">
+              <span class="product-price">R$ 42,90</span>
+              <button class="btn-card" onclick="openWhatsApp('Máscara Nutritiva')"><i class="fab fa-whatsapp"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-cat="cabelo">
+          <div class="product-img" style="background: linear-gradient(135deg,#a8d8ea,#4a90d9)">
+            <span class="product-emoji">💧</span>
+          </div>
+          <div class="product-info">
+            <span class="product-cat">Cabelo</span>
+            <h3>Shampoo Revitalizante</h3>
+            <p>Limpeza suave com ingredientes naturais. Fortalece e dá brilho ao cabelo.</p>
+            <div class="product-footer">
+              <span class="product-price">R$ 35,90</span>
+              <button class="btn-card" onclick="openWhatsApp('Shampoo Revitalizante')"><i class="fab fa-whatsapp"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- SKINCARE -->
+        <div class="product-card" data-cat="skincare">
+          <div class="product-badge new-badge">Novo</div>
+          <div class="product-img" style="background: linear-gradient(135deg,#c9f0ff,#7ec8e3)">
+            <span class="product-emoji">🫧</span>
+          </div>
+          <div class="product-info">
+            <span class="product-cat">Skincare</span>
+            <h3>Sérum Vitamina C</h3>
+            <p>Sérum clareador com vitamina C estabilizada. Uniformiza o tom da pele e ilumina.</p>
+            <div class="product-footer">
+              <span class="product-price">R$ 89,90</span>
+              <button class="btn-card" onclick="openWhatsApp('Sérum Vitamina C')"><i class="fab fa-whatsapp"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-cat="skincare">
+          <div class="product-img" style="background: linear-gradient(135deg,#fde2ff,#c77dff)">
+            <span class="product-emoji">🌙</span>
+          </div>
+          <div class="product-info">
+            <span class="product-cat">Skincare</span>
+            <h3>Creme Noturno</h3>
+            <p>Hidratante regenerador para uso noturno com retinol suave. Pele renovada ao acordar.</p>
+            <div class="product-footer">
+              <span class="product-price">R$ 74,90</span>
+              <button class="btn-card" onclick="openWhatsApp('Creme Noturno')"><i class="fab fa-whatsapp"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-cat="skincare">
+          <div class="product-img" style="background: linear-gradient(135deg,#e8f5e9,#a5d6a7)">
+            <span class="product-emoji">🌱</span>
+          </div>
+          <div class="product-info">
+            <span class="product-cat">Skincare</span>
+            <h3>Protetor Solar FPS 50</h3>
+            <p>Proteção solar com toque seco e controle de oleosidade. Ideal para uso diário.</p>
+            <div class="product-footer">
+              <span class="product-price">R$ 58,90</span>
+              <button class="btn-card" onclick="openWhatsApp('Protetor Solar FPS 50')"><i class="fab fa-whatsapp"></i></button>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /products-grid -->
+    </div>
+  </section>
+
+  <!-- BANNER CTA -->
+  <section class="banner-cta">
+    <div class="banner-bg">
+      <div class="banner-blob"></div>
+    </div>
+    <div class="banner-content">
+      <span class="banner-tag">✦ Oferta Especial</span>
+      <h2>Sua beleza merece o<br/><em>melhor cuidado</em></h2>
+      <p>Compre via WhatsApp e ganhe frete grátis nas compras acima de R$ 150,00.</p>
+      <button class="btn-primary btn-large" onclick="openWhatsApp()">
+        <i class="fab fa-whatsapp"></i> Comprar Agora
+      </button>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section class="section" id="contato">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">✦ Fale Conosco</span>
+        <h2 class="section-title">Entre em <em>Contato</em></h2>
+        <p class="section-desc">Estamos prontas para te ajudar a encontrar os produtos perfeitos!</p>
+      </div>
+      <div class="contato-grid">
+        <div class="contato-card contato-main" onclick="openWhatsApp()">
+          <div class="contato-icon">
+            <i class="fab fa-whatsapp"></i>
+          </div>
+          <h3>WhatsApp</h3>
+          <p class="contato-number">+55 (83) 9 9999-0000</p>
+          <p>Atendimento de segunda a sábado, das 8h às 20h. Resposta rápida!</p>
+          <button class="btn-primary">
+            <i class="fab fa-whatsapp"></i> Enviar Mensagem
+          </button>
+        </div>
+        <div class="contato-side">
+          <div class="contato-card contato-small">
+            <div class="contato-icon-sm"><i class="fab fa-instagram"></i></div>
+            <div>
+              <h4>Instagram</h4>
+              <p>@pinkmaster.oficial</p>
+            </div>
+          </div>
+          <div class="contato-card contato-small">
+            <div class="contato-icon-sm"><i class="fa-solid fa-clock"></i></div>
+            <div>
+              <h4>Horário</h4>
+              <p>Seg – Sáb: 8h às 20h</p>
+            </div>
+          </div>
+          <div class="contato-card contato-small">
+            <div class="contato-icon-sm"><i class="fa-solid fa-location-dot"></i></div>
+            <div>
+              <h4>Localização</h4>
+              <p>Atendimento online e presencial</p>
+            </div>
+          </div>
+          <div class="contato-card contato-small">
+            <div class="contato-icon-sm"><i class="fa-solid fa-truck"></i></div>
+            <div>
+              <h4>Entrega</h4>
+              <p>Para todo o Brasil</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-logo">
+          <span class="logo-icon"><i class="fa-solid fa-heart"></i></span>
+          <div class="logo-text">
+            <span class="logo-pink">Pink</span><span class="logo-master">Master</span>
+          </div>
+        </div>
+        <p class="footer-tagline">Beleza que celebra quem você é.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+          <a href="#" onclick="openWhatsApp()" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Pink Master. Todos os direitos reservados.</p>
+        <div class="footer-links">
+          <a href="#">Política de Privacidade</a>
+          <a href="#">Termos de Uso</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FAB WHATSAPP -->
+  <button class="fab-whatsapp" onclick="openWhatsApp()" aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+    <span class="fab-tooltip">Fale conosco!</span>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
